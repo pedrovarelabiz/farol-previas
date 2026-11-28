@@ -89,7 +89,12 @@ footer a{color:#dfe6ef}
 .desp textarea,.desp input[type=text]{font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
 .desp textarea{min-height:120px}.desp .campo{margin:0 0 12px}.desp .campo label{display:block;font-weight:600;font-size:15px}
 .desp .campo input{margin-top:6px;font-weight:400}
-.desp .fotos{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:12px 0 4px}.desp .fotos input{margin-top:4px}
+.desp .add{display:flex;align-items:center;justify-content:center;gap:10px;border:2px dashed #c3ccd8;border-radius:14px;padding:18px;margin:0 0 12px;font-weight:700;cursor:pointer;background:#fff}
+.desp .add input{display:none}.desp .add svg{width:24px;height:24px}
+.desp .miniaturas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px}.desp .miniaturas:empty{display:none}
+.desp .mini{position:relative}.desp .mini img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+.desp .mini button{position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(15,27,45,.8);color:#fff;font-size:14px;cursor:pointer}
+.desp .privado{font-size:13px;color:var(--mute);margin:10px 0 0}
 .desp .aviso{margin:10px 0;padding:11px 13px;border-radius:10px;background:#fff4d6;font-size:15px}
 .desp .urg{margin:0 0 14px;padding:10px 13px;border-radius:10px;background:#fdecec;font-size:15px}.desp .urg a{font-weight:700}
 .desp .erro{color:#b42318;font-size:14px;margin:6px 0 0}.desp .erro:empty{display:none}
