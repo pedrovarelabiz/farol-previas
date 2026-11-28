@@ -70,6 +70,16 @@ footer a{color:#dfe6ef}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid var(--line)}
 .barra .btn{flex:1;justify-content:center;padding:13px 10px}
 @media (max-width:720px){.barra{display:flex}header .btn{display:none}.hero .w{padding:56px 20px 64px}section{padding:56px 0}}
+
+.desp .q{margin:0 0 18px}.desp .q[hidden]{display:none}.desp .q>b{display:block;margin-bottom:8px}
+.desp .chips{display:flex;flex-wrap:wrap;gap:8px}
+.desp .chip{font:inherit;font-size:15px;padding:9px 13px;border:1.5px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+.desp .chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.desp .aviso{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#fff4d6;font-size:15px}
+.desp .fim{display:grid;gap:12px}.desp .fim[hidden]{display:none}
+.desp .fim input,.desp .fim textarea{font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
+.desp .fotos{display:flex;gap:10px;align-items:flex-start;font-size:15px}.desp .fotos input{width:auto;margin-top:4px}
+.desp .dica{font-size:14px;color:var(--mute);margin:0}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "As da Rapidez", "telephone": "962 710 631", "areaServed": "Lisboa", "address": "R. Angelina Vidal 58, 1170-113 Lisboa, Portugal", "aggregateRating": {"@type": "AggregateRating", "ratingValue": 4.4, "reviewCount": 16}}</script>
 </head><body>
@@ -86,12 +96,42 @@ footer a{color:#dfe6ef}
 <div><h2>Porque nos escolhem</h2><ul class="lista" style="margin-top:22px"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Aberto 24 horas, todos os dias da semana</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Nota de 4,4 no Google, com 16 avaliações</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Eletricidade, canalização e persianas num só contacto</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Loja em Lisboa, na Rua Angelina Vidal</span></li></ul></div></div></section>
 <section><div class="w duas"><div><h2>Onde trabalhamos</h2><p class="lead" style="margin-bottom:18px">Trabalha em Lisboa, com morada na Rua Angelina Vidal, na zona de Alvalade. Ligue e diga o que precisa.</p><h3 style="margin:28px 0 6px">Horário</h3><table class="horario"><tr><td>Todos os dias</td><td>24 horas</td></tr></table></div>
 <iframe class="mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.%20Angelina%20Vidal%2058%2C%201170-113%20Lisboa%2C%20Portugal&output=embed" title="Mapa"></iframe></div></section>
-<section class="alt" id="orcamento"><div class="w duas"><div><h2>Peça um orçamento</h2><p class="lead">Sem compromisso. Diga-nos o que precisa e a zona, e respondemos o mais depressa possível.</p>
-<div class="ctas"><a class="btn btn-ink" href="tel:+351962710631"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 962 710 631</a><a class="btn btn-wa" href="https://wa.me/351962710631?text=Ol%C3%A1%2C%20vi%20o%20vosso%20site%20e%20queria%20pedir%20um%20or%C3%A7amento."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg> WhatsApp</a></div></div><div class="card"><form class="form" id="f"><input name="nome" placeholder="O seu nome" required>
-<input name="zona" placeholder="Zona ou freguesia">
-<select name="servico"><option>Instalações elétricas</option><option>Reparação de avarias</option><option>Quadros elétricos</option><option>Iluminação</option><option>Persianas</option><option>Canalização</option><option>Outro</option></select>
-<textarea name="msg" placeholder="Descreva o que precisa"></textarea>
-<button class="btn btn-acc" type="submit">Enviar pedido por WhatsApp</button></form><script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);var m='Olá, chamo-me '+d.get('nome')+'. Preciso de: '+d.get('servico')+'. '+d.get('msg')+' (Zona: '+d.get('zona')+')';window.open('https://wa.me/351962710631?text='+encodeURIComponent(m),'_blank');});</script></div></div></section>
+<section class="alt" id="orcamento"><div class="w duas"><div><h2>Peça um orçamento</h2><p class="lead">Responda a umas perguntas rápidas. O pedido chega-nos já explicado e respondemos mais depressa, sem compromisso.</p>
+<div class="ctas"><a class="btn btn-ink" href="tel:+351962710631"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 962 710 631</a><a class="btn btn-wa" href="https://wa.me/351962710631?text=Ol%C3%A1%2C%20vi%20o%20vosso%20site%20e%20queria%20pedir%20um%20or%C3%A7amento."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg> WhatsApp</a></div></div><div class="card"><div class="desp" id="desp"><div class="perguntas"></div>
+<form class="fim" hidden><input name="zona" placeholder="Zona ou freguesia" required>
+<input name="nome" placeholder="O seu nome" required><input name="hora" placeholder="Melhor hora para ligar (opcional)">
+<textarea name="msg" placeholder="Quer acrescentar alguma coisa? (opcional)"></textarea>
+<label class="fotos"><input type="checkbox" name="fotos" value="1" checked><span>Vou enviar fotos do problema ou do quadro no WhatsApp, a seguir à mensagem.</span></label>
+<button class="btn btn-acc" type="submit">Enviar pedido por WhatsApp</button>
+<p class="dica">Abre o WhatsApp com o pedido já escrito. Só tem de carregar em enviar.</p></form></div>
+<script type="application/json" id="desp-dados">{"wa": "351962710631", "perguntas": [{"id": "problema", "texto": "O que se passa?", "opcoes": ["Sem luz em casa toda", "Sem luz numa parte da casa", "O disjuntor ou o diferencial dispara", "Tomada, interruptor ou luz avariada", "Cheiro a queimado ou faíscas", "Instalação nova ou remodelação", "Mudar ou ampliar o quadro eléctrico", "Certificado ou inspecção", "Outra coisa"]}, {"id": "vizinhos", "texto": "Os vizinhos também estão sem luz?", "se": {"problema": ["Sem luz em casa toda"]}, "opcoes": ["Sim", "Não", "Não sei"], "aviso": {"Sim": "Pode ser uma falha da rede pública. Confirme com a E-REDES antes de chamar um eletricista."}}, {"id": "dispara", "texto": "Quando dispara?", "se": {"problema": ["O disjuntor ou o diferencial dispara"]}, "opcoes": ["Quando ligo um aparelho", "Quando chove", "Sem razão aparente", "Não consigo voltar a ligar"]}, {"id": "perigo", "texto": "Ainda há cheiro, fumo ou faíscas?", "se": {"problema": ["Cheiro a queimado ou faíscas"]}, "opcoes": ["Sim, agora", "Já parou"], "aviso": {"Sim, agora": "Se houver fumo ou fogo, ligue já o 112. Se for seguro, desligue o quadro geral."}}, {"id": "obra", "texto": "Que tipo de trabalho?", "se": {"problema": ["Instalação nova ou remodelação"]}, "opcoes": ["Casa toda", "Cozinha ou casa de banho", "Mais tomadas ou pontos de luz", "Carregador de carro eléctrico"]}, {"id": "urgencia", "texto": "Para quando precisa?", "opcoes": ["Urgente, hoje", "Nos próximos dias", "Esta semana", "Sem pressa, quero um orçamento"]}, {"id": "imovel", "texto": "Onde é?", "opcoes": ["Apartamento", "Moradia", "Loja, escritório ou restaurante"]}, {"id": "idade", "texto": "A instalação eléctrica tem mais ou menos quantos anos?", "opcoes": ["Menos de 10", "Entre 10 e 30", "Mais de 30", "Não sei"]}]}</script><script>
+(function(){
+var P=JSON.parse(document.getElementById('desp-dados').textContent),R={},raiz=document.getElementById('desp');
+var lista=raiz.querySelector('.perguntas'),fim=raiz.querySelector('.fim');
+function visivel(p){if(!p.se)return true;for(var k in p.se){if(p.se[k].indexOf(R[k])<0)return false;}return true;}
+function render(){lista.textContent='';var tudo=true;
+ for(let i=0;i<P.perguntas.length;i++){const p=P.perguntas[i];if(!visivel(p)){delete R[p.id];continue;}
+  var d=document.createElement('div');d.className='q';var t=document.createElement('b');t.textContent=p.texto;d.appendChild(t);
+  var c=document.createElement('div');c.className='chips';
+  p.opcoes.forEach(function(o){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=o;
+   b.setAttribute('aria-pressed',R[p.id]===o?'true':'false');
+   b.onclick=function(){R[p.id]=o;render();};c.appendChild(b);});
+  d.appendChild(c);
+  if(p.aviso&&p.aviso[R[p.id]]){var a=document.createElement('p');a.className='aviso';a.textContent=p.aviso[R[p.id]];d.appendChild(a);}
+  lista.appendChild(d);
+  if(!R[p.id]){tudo=false;break;}}
+ fim.hidden=!tudo;}
+function folha(f){var l=['*Pedido pelo site*',''];
+ P.perguntas.forEach(function(p){if(R[p.id])l.push(p.texto+' '+R[p.id]);});
+ l.push('');l.push('Zona: '+f.get('zona'));l.push('Nome: '+f.get('nome'));
+ if(f.get('hora'))l.push('Melhor hora para ligar: '+f.get('hora'));
+ if(f.get('msg'))l.push('Notas: '+f.get('msg'));
+ if(f.get('fotos'))l.push('','Vou enviar fotos a seguir.');
+ return l.join('\n');}
+fim.addEventListener('submit',function(e){e.preventDefault();
+ window.open('https://wa.me/'+P.wa+'?text='+encodeURIComponent(folha(new FormData(fim))),'_blank');});
+render();})();
+</script></div></div></section>
 <section class="cta-final"><div class="w"><h2>Uma avaria não espera.</h2><p>Precisa de um eletricista em Lisboa? Ligue a qualquer hora e explique-nos o problema.</p><div class="ctas"><a class="btn btn-acc" href="tel:+351962710631"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Ligar agora</a><a class="btn btn-wa" href="https://wa.me/351962710631?text=Ol%C3%A1%2C%20vi%20o%20vosso%20site%20e%20queria%20pedir%20um%20or%C3%A7amento."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg> WhatsApp</a></div></div></section>
 <footer><div class="w"><div>© 2026 As da Rapidez · Lisboa<br>Site por Farol Digital (Labirinto Erudito, NIPC 519509480) · <a href="https://previa.faroldigital.pt/sair/?n=as-da-rapidez" style="color:inherit">Não quero receber mais contactos</a></div>
 <a class="lre" href="https://www.livroreclamacoes.pt/Inicio/" rel="noopener" target="_blank" title="Livro de Reclamações Electrónico">Livro de Reclamações Electrónico</a></div></footer>
