@@ -43,7 +43,11 @@
     if (!D.feito) {
       box.appendChild(el("p", "", "Já fez este trabalho? Marque-o como feito e envie ao cliente o pedido de avaliação no Google."));
       const b = el("button", "bt b-feito", "Trabalho feito"); b.type = "button"; b.onclick = () => marcarFeito(b, erro);
-      box.appendChild(b); box.appendChild(erro); return;
+      box.appendChild(b); box.appendChild(erro);
+      const lembrar = el("a", "bt b-linha", "Lembrar-me daqui a " + D.diasLembrete + " dias"); lembrar.href = "/p/" + D.codigo + "/lembrete.ics";
+      box.appendChild(lembrar);
+      box.appendChild(el("p", "nota", "Fica no calendário do telemóvel, com o link deste pedido."));
+      return;
     }
     box.appendChild(el("p", "ok", "Trabalho feito a " + dia(D.feito) + "."));
     if (D.aval) { box.appendChild(blocoAvaliacao()); return; }
