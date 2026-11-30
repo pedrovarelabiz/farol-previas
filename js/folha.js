@@ -4,6 +4,7 @@
   const D = JSON.parse(document.getElementById("folha-dados").textContent);
   const box = document.getElementById("trabalho");
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const ESPERA_PERGUNTAS = 60000; // ms depois do pedido em que ainda vale a pena esperar pelas perguntas
   const QR_LARGURA = 280; // píxeis; cabe num telemóvel de 320 de largura
   const dia = (ms) => new Date(ms).toLocaleDateString("pt-PT");
   const primeiro = (D.nome || "").trim().split(/\s+/)[0];
@@ -96,4 +97,8 @@
     box.appendChild(copiar);
   }
   render();
+  // As perguntas "Ficou por saber" ficam prontas uns segundos depois do pedido. Quem abre a folha antes disso vê-as
+  // aparecer sozinhas: a página recarrega de 4 em 4 segundos até o servidor dizer que acabou (com ou sem perguntas),
+  // e nunca depois do primeiro minuto do pedido.
+  if (D.aEsperaDePerguntas && Date.now() - D.criado < ESPERA_PERGUNTAS) setTimeout(() => location.reload(), 4000);
 })();
