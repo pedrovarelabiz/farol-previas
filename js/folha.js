@@ -1,16 +1,42 @@
-// Folha do pedido (/p/<código>): caixa "Trabalho" com o botão Trabalho feito, o pedido de avaliação ao cliente
-// e a avaliação que o cliente deixou. Só textContent; os dados vêm do Worker (pedidos.js, dadosFolha).
+// Folha do pedido (/p/<código>): caixa "Trabalho" com o aviso "estou a caminho", o botão Trabalho feito, o pedido de
+// avaliação ao cliente (código QR para quem ainda está com ele, ou mensagem de WhatsApp) e a avaliação que o cliente deixou. Só textContent; os dados vêm do Worker (pedidos.js, dadosFolha).
 (function () {
   const D = JSON.parse(document.getElementById("folha-dados").textContent);
   const box = document.getElementById("trabalho");
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const QR_LARGURA = 280; // píxeis; cabe num telemóvel de 320 de largura
   const dia = (ms) => new Date(ms).toLocaleDateString("pt-PT");
   const primeiro = (D.nome || "").trim().split(/\s+/)[0];
+  const ola = "Olá" + (primeiro ? " " + primeiro : "");
 
   function mensagemCliente() {
-    return "Olá " + primeiro + ", obrigado pela confiança.\n\n" +
+    return ola + ", obrigado pela confiança.\n\n" +
       "Se gostou do trabalho, a sua opinião no Google ajuda muito. Deixámos tudo preparado, leva 1 minuto:\n" +
       location.origin + "/a/" + D.codigo;
+  }
+
+  function mensagemCaminho() {
+    return ola + ", estou a caminho. Chego dentro de pouco tempo." + (D.negocio ? "\n" + D.negocio : "");
+  }
+
+  function linkWhatsApp(rotulo, classe, msg) {
+    const a = el("a", "bt " + classe, rotulo);
+    a.href = "https://wa.me/?text=" + encodeURIComponent(msg); a.target = "_blank"; a.rel = "noopener";
+    return a;
+  }
+
+  // Código QR do endereço da avaliação, desenhado num canvas (qrcode.js). Devolve null se a biblioteca não carregou.
+  function codigoQR(texto) {
+    if (typeof qrcode !== "function") return null;
+    const q = qrcode(0, "M"); q.addData(texto); q.make();
+    // Cada módulo tem um número inteiro de píxeis e o canvas não é esticado pelo CSS: módulos desiguais lêem-se mal.
+    const n = q.getModuleCount(), margem = 2, lado = Math.max(4, Math.floor(QR_LARGURA / (n + margem * 2))), c = el("canvas", "qr");
+    c.width = c.height = (n + margem * 2) * lado;
+    c.setAttribute("role", "img"); c.setAttribute("aria-label", "Código QR da avaliação");
+    const g = c.getContext("2d");
+    g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.fillStyle = "#0f1b2d";
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) g.fillRect((x + margem) * lado, (y + margem) * lado, lado, lado);
+    return c;
   }
 
   async function marcarFeito(b, erro) {
@@ -41,7 +67,9 @@
     box.appendChild(el("h2", "", "Trabalho"));
     const erro = el("p", "nota");
     if (!D.feito) {
-      box.appendChild(el("p", "", "Já fez este trabalho? Marque-o como feito e envie ao cliente o pedido de avaliação no Google."));
+      box.appendChild(linkWhatsApp("Avisar que estou a caminho", "b-wa", mensagemCaminho()));
+      box.appendChild(el("p", "nota", "Abre o WhatsApp com a mensagem escrita. Escolha a conversa do cliente e envie."));
+      box.appendChild(el("p", "ou", "Já fez este trabalho? Marque-o como feito e peça a avaliação no Google enquanto ainda está com o cliente."));
       const b = el("button", "bt b-feito", "Trabalho feito"); b.type = "button"; b.onclick = () => marcarFeito(b, erro);
       box.appendChild(b); box.appendChild(erro);
       const lembrar = el("a", "bt b-linha", "Lembrar-me daqui a " + D.diasLembrete + " dias"); lembrar.href = "/p/" + D.codigo + "/lembrete.ics";
@@ -51,12 +79,16 @@
     }
     box.appendChild(el("p", "ok", "Trabalho feito a " + dia(D.feito) + "."));
     if (D.aval) { box.appendChild(blocoAvaliacao()); return; }
-    box.appendChild(el("p", "nota", "Envie esta mensagem ao cliente. Ao carregar, escolha a conversa dele no WhatsApp."));
+    const qr = codigoQR(location.origin + "/a/" + D.codigo);
+    if (qr) {
+      box.appendChild(el("p", "", "Ainda está com o cliente? Peça-lhe para apontar a câmara do telemóvel a este código."));
+      box.appendChild(qr);
+      box.appendChild(el("p", "nota", "Abre a avaliação já preparada: o cliente escolhe as estrelas e o que gostou, e o texto fica escrito para publicar no Google."));
+    }
+    box.appendChild(el("p", qr ? "ou" : "nota", (qr ? "Já saiu? " : "") + "Envie esta mensagem ao cliente. Ao carregar, escolha a conversa dele no WhatsApp."));
     const msg = mensagemCliente();
     box.appendChild(el("div", "msg", msg));
-    const wa = el("a", "bt b-wa", "Enviar ao cliente pelo WhatsApp");
-    wa.href = "https://wa.me/?text=" + encodeURIComponent(msg); wa.target = "_blank"; wa.rel = "noopener";
-    box.appendChild(wa);
+    box.appendChild(linkWhatsApp("Enviar ao cliente pelo WhatsApp", "b-wa", msg));
     const copiar = el("button", "bt b-linha", "Copiar mensagem"); copiar.type = "button";
     copiar.onclick = async () => {
       try { await navigator.clipboard.writeText(msg); copiar.textContent = "Copiada"; } catch (e) { copiar.textContent = "Não deu para copiar"; }
