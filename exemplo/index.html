@@ -1,0 +1,231 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Eletricista Exemplo · Eletricista em Lisboa</title>
+<meta name="description" content="Este é um site de exemplo da Farol Digital. Mostra como fica o site de um eletricista e como os clientes pedem um orçamento.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Eletricista Exemplo · o seu novo site">
+<meta property="og:description" content="Pré-visualização preparada pela Farol Digital: Eletricista em Lisboa, com resposta rápida">
+<meta property="og:image" content="https://faroldigital.pt/exemplo/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://faroldigital.pt/exemplo/"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1b2d;--ink2:#26364d;--mute:#5b6b80;--line:#e3e8ef;--bg:#ffffff;--soft:#f5f7fa;--acc:#ffc21a;--acc-ink:#1a1400;--ok:#1f8f4e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.previa{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.previa b{color:var(--acc)}
+.previa a.quero{display:inline-block;margin-left:10px;background:#25d366;color:#fff;font-weight:700;padding:4px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.marca{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:19px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;min-width:0}
+.marca span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.raio{width:34px;height:34px;border-radius:9px;background:var(--acc);display:grid;place-items:center;flex:none}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:13px 20px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;white-space:nowrap}
+.btn-acc{background:var(--acc);color:var(--acc-ink)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-wa{background:#25d366;color:#05310f}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+header .btn{padding:10px 16px;font-size:15px}
+.hero{position:relative;color:#fff;background:var(--ink)}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.38}
+.hero .w{position:relative;padding:88px 20px 96px}
+.kick{display:inline-block;background:rgba(255,194,26,.16);color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:8px}
+h1{font-family:Archivo,Inter,sans-serif;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.02em;margin:16px 0 14px;max-width:16ch}
+.hero p{font-size:19px;max-width:56ch;color:#dfe6ef;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.nota{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:15px;color:#dfe6ef}
+.estrelas{color:var(--acc);letter-spacing:2px;font-size:18px}
+section{padding:72px 0}
+.alt{background:var(--soft)}
+h2{font-family:Archivo,Inter,sans-serif;font-size:clamp(26px,4vw,38px);letter-spacing:-.015em;line-height:1.15;margin:0 0 10px}
+.lead{color:var(--mute);max-width:60ch;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{margin:12px 0 6px;font-size:19px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.ico{width:44px;height:44px;border-radius:12px;background:#fff6d9;display:grid;place-items:center}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:36px;align-items:center}
+.foto{border-radius:18px;overflow:hidden;aspect-ratio:3/2;background:#ddd center/cover}
+.como{list-style:none;counter-reset:c;padding:0;margin:8px 0 0;display:grid;gap:16px}.como li{counter-increment:c;position:relative;padding-left:48px}
+.como li:before{content:counter(c);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--acc);font-weight:800;display:flex;align-items:center;justify-content:center}
+@media(max-width:819px){.como{display:none}}
+#orcamento{scroll-margin-top:60px}
+.como b{display:block}.como span{color:var(--mute);font-size:15px}
+.lista{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.lista li{display:flex;gap:12px;align-items:flex-start}
+.lista svg{flex:none;margin-top:3px}
+.horario{width:100%;border-collapse:collapse;font-size:16px}
+.horario td{padding:9px 0;border-bottom:1px solid var(--line)}
+.horario td:last-child{text-align:right;color:var(--mute)}
+.mapa{border:0;width:100%;height:320px;border-radius:16px}
+.form{display:grid;gap:12px}
+.form input,.form textarea,.form select{font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
+.form textarea{min-height:110px}
+.cta-final{background:var(--ink);color:#fff;text-align:center}
+.cta-final p{color:#cfd8e3;margin:0 auto 26px;max-width:52ch}
+.cta-final .ctas{justify-content:center}
+footer{background:#0a1320;color:#a9b6c6;font-size:14px;padding:34px 0 96px}
+footer .w{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer a{color:#dfe6ef}
+.lre img{height:42px;background:#fff;border-radius:6px;padding:4px}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid var(--line)}
+.barra .btn{flex:1;justify-content:center;padding:13px 10px}
+@media (max-width:720px){.barra{display:flex}header .btn{display:none}.hero .w{padding:56px 20px 64px}section{padding:56px 0}}
+
+.desp .topo-d{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.desp .voltar{font:inherit;font-size:15px;background:none;border:0;color:var(--mute);cursor:pointer;padding:6px 0}
+.desp .voltar[hidden]{display:none}
+.desp .prog{flex:1}.desp .prog small{display:block;color:var(--mute);font-size:13px;margin-bottom:5px}
+.desp .barra-p{height:6px;background:var(--line);border-radius:99px;overflow:hidden}.desp .barra-p i{display:block;height:100%;background:var(--acc);transition:width .25s}
+.desp h3{font-size:22px;margin:0 0 6px}.desp .ajuda{color:var(--mute);font-size:15px;margin:0 0 14px}
+.desp .ops{display:grid;gap:8px;margin:0 0 6px}
+.desp .op{font:inherit;font-size:16px;text-align:left;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}
+.desp .op:hover{border-color:var(--ink)}.desp .op[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.desp .grupo{margin:0 0 16px}.desp .grupo b{display:block;margin:0 0 8px}.desp .grupo .ops{grid-template-columns:1fr 1fr}
+.desp textarea,.desp input[type=text]{font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
+.desp textarea{min-height:120px}.desp .campo{margin:0 0 12px}.desp .campo label{display:block;font-weight:600;font-size:15px}
+.desp .campo input{margin-top:6px;font-weight:400}
+.desp .add{display:flex;align-items:center;justify-content:center;gap:10px;border:2px dashed #c3ccd8;border-radius:14px;padding:18px;margin:0 0 12px;font-weight:700;cursor:pointer;background:#fff}
+.desp .add input{display:none}.desp .add svg{width:24px;height:24px}
+.desp .miniaturas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px}.desp .miniaturas:empty{display:none}
+.desp .mini{position:relative}.desp .mini img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+.desp .mini button{position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(15,27,45,.8);color:#fff;font-size:14px;cursor:pointer}
+.desp .privado{font-size:13px;color:var(--mute);margin:10px 0 0}
+.desp .aviso{margin:10px 0;padding:11px 13px;border-radius:10px;background:#fff4d6;font-size:15px}
+.desp .urg{margin:0 0 14px;padding:10px 13px;border-radius:10px;background:#fdecec;font-size:15px}.desp .urg a{font-weight:700}
+.desp .erro{color:#b42318;font-size:14px;margin:6px 0 0}.desp .erro:empty{display:none}
+.desp .seguir{width:100%;justify-content:center;margin-top:10px}.desp .seguir:disabled{opacity:.5;cursor:default}
+.desp .resumo{background:#d9fdd3;border-radius:12px;padding:12px 14px;white-space:pre-wrap;font-size:15px;line-height:1.45;margin:0 0 12px}
+.desp .dica{font-size:14px;color:var(--mute);margin:8px 0 0}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Eletricista Exemplo", "telephone": "928 356 076", "areaServed": "Lisboa", "address": "Lisboa"}</script>
+</head><body>
+<div class="previa">Pré-visualização preparada pela <b>Farol Digital</b> para Eletricista Exemplo. Ainda não está publicada.<a class="quero" href="https://faroldigital.pt/oferta/exemplo/">Quero este site: 30 dias grátis</a></div>
+<header><div class="w"><div class="marca"><div class="raio"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1a1400"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><span>Eletricista Exemplo</span></div>
+<a class="btn btn-acc" href="tel:+351928356076"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 928 356 076</a></div></header>
+<div class="hero"><div class="bg" style="background-image:url(../img/hero.jpg)"></div><div class="w">
+<span class="kick">Eletricista em Lisboa</span>
+<h1>Eletricista em Lisboa, com resposta rápida</h1><p>Este é um site de exemplo da Farol Digital. Mostra como fica o site de um eletricista e como os clientes pedem um orçamento.</p>
+<div class="ctas"><a class="btn btn-wa" href="#orcamento"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg> Pedir orçamento</a><a class="btn btn-acc" href="tel:+351928356076"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Ligar agora</a></div>
+</div></div>
+<section><div class="w"><h2>O que fazemos</h2><p class="lead">Os serviços aparecem assim, com as palavras que os clientes usam quando procuram.</p><div class="grid"><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b07f00" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Avarias e urgências</h3><p>Quadro que dispara, casa sem luz, tomadas que não funcionam.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b07f00" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h4"/></svg></div><h3>Quadros eléctricos</h3><p>Substituição e ampliação do quadro, com disjuntores e diferenciais novos.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b07f00" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V18h6v-1.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></div><h3>Instalações novas</h3><p>Instalação eléctrica completa em casas, lojas e escritórios.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b07f00" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Remodelações</h3><p>Mudança de tomadas, interruptores e circuitos em obras de remodelação.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b07f00" stroke-width="2"><path d="M5 18h10V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2zM15 10h2a2 2 0 0 1 2 2v4a1 1 0 0 0 2 0V9l-3-3"/></svg></div><h3>Iluminação</h3><p>Focos LED, iluminação de exterior e sensores de presença.</p></div><div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b07f00" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Certificação</h3><p>Preparação da instalação para a inspecção e o certificado.</p></div></div></div></section>
+<section class="alt"><div class="w duas"><div class="foto" style="background-image:url(../img/quadro.jpg)"></div>
+<div><h2>Porque nos escolhem</h2><ul class="lista" style="margin-top:22px"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Pedidos de orçamento com fotos, respondidos no mesmo dia</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Orçamento antes de começar o trabalho</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Trabalho limpo e explicado ao cliente</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1f8f4e" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>Serviço para particulares e empresas</span></li></ul></div></div></section>
+<section><div class="w duas"><div><h2>Onde trabalhamos</h2><p class="lead" style="margin-bottom:18px">Num site real, aqui aparecem a morada, as zonas onde o profissional trabalha e o horário.</p></div>
+<iframe class="mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lisboa&output=embed" title="Mapa"></iframe></div></section>
+<section class="alt" id="orcamento"><div class="w duas"><div><h2>Peça um orçamento em 1 minuto</h2><p class="lead">Sem compromisso. Responda a umas perguntas, junte fotos e o pedido chega-nos já explicado, por isso respondemos mais depressa.</p>
+<ol class="como"><li><b>Diga o que se passa</b><span>Carregue nas respostas, junte fotos do problema e, se quiser, descreva por palavras suas.</span></li><li><b>Confirme o resumo</b><span>Vê o pedido tal como nos vai chegar, com as fotos.</span></li><li><b>Envie pelo WhatsApp</b><span>Com um toque. O pedido chega-nos completo, fotos incluídas.</span></li></ol></div><div class="card"><div class="desp" id="desp"><noscript>Ligue-nos para pedir um orçamento.</noscript></div><script type="application/json" id="desp-dados">{"slug": "exemplo", "wa": "351928356076", "tel": "+351928356076", "telTxt": "928 356 076", "perguntas": {"problema": {"texto": "O que se passa?", "opcoes": ["Sem luz em casa toda", "Sem luz numa parte da casa", "O disjuntor ou o diferencial dispara", "Tomada, interruptor ou luz avariada", "Cheiro a queimado ou faíscas", "Instalação nova ou remodelação", "Mudar ou ampliar o quadro eléctrico", "Certificado ou inspecção", "Outra coisa"]}, "vizinhos": {"texto": "Os vizinhos também estão sem luz?", "se": {"problema": ["Sem luz em casa toda"]}, "opcoes": ["Sim", "Não", "Não sei"], "aviso": {"Sim": "Pode ser uma falha da rede pública. Confirme com a E-REDES antes de chamar um eletricista."}}, "dispara": {"texto": "Quando dispara?", "se": {"problema": ["O disjuntor ou o diferencial dispara"]}, "opcoes": ["Quando ligo um aparelho", "Quando chove", "Sem razão aparente", "Não consigo voltar a ligar"]}, "perigo": {"texto": "Ainda há cheiro, fumo ou faíscas?", "se": {"problema": ["Cheiro a queimado ou faíscas"]}, "opcoes": ["Sim, agora", "Já parou"], "aviso": {"Sim, agora": "Se houver fumo ou fogo, ligue já o 112. Se for seguro, desligue o quadro geral."}}, "obra": {"texto": "Que tipo de trabalho?", "se": {"problema": ["Instalação nova ou remodelação"]}, "opcoes": ["Casa toda", "Cozinha ou casa de banho", "Mais tomadas ou pontos de luz", "Carregador de carro eléctrico"]}, "urgencia": {"texto": "Para quando precisa?", "opcoes": ["Urgente, hoje", "Nos próximos dias", "Esta semana", "Sem pressa, quero um orçamento"]}, "imovel": {"texto": "Onde é?", "opcoes": ["Apartamento", "Moradia", "Loja, escritório ou restaurante"]}, "idade": {"texto": "A instalação tem mais ou menos quantos anos?", "opcoes": ["Menos de 10", "Entre 10 e 30", "Mais de 30", "Não sei"]}}, "passos": [{"tipo": "escolha", "q": "problema"}, {"tipo": "escolha", "q": "vizinhos"}, {"tipo": "escolha", "q": "dispara"}, {"tipo": "escolha", "q": "perigo"}, {"tipo": "escolha", "q": "obra"}, {"tipo": "texto", "titulo": "Mostre-nos o problema", "ajuda": "Fotos e uma descrição ajudam a dar um orçamento certo à primeira. Ambos opcionais.", "exemplo": "Ex.: começou depois de ligar o forno; a cozinha e a sala estão sem luz."}, {"tipo": "escolha", "q": "urgencia"}, {"tipo": "varias", "titulo": "Sobre o local", "qs": ["imovel", "idade"]}, {"tipo": "contacto", "titulo": "Para quem é o orçamento?"}, {"tipo": "resumo", "titulo": "Confirme o seu pedido"}]}</script><script>(function(){
+// Pedido guiado (despistador.py). Só textContent e dados nossos; nada do cliente entra como HTML.
+const D=JSON.parse(document.getElementById('desp-dados').textContent),Q=D.perguntas,raiz=document.getElementById('desp');
+const R={},C={nome:'',zona:'',hora:''},FOTOS=[];let T='',i=0,avisoDe=null,aEnviar=false;
+const MAX_FOTOS=4,LADO=1600;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+function visivelQ(id){const q=Q[id];if(!q.se)return true;return Object.keys(q.se).every(k=>q.se[k].includes(R[k]));}
+function visiveis(){Object.keys(Q).forEach(id=>{if(!visivelQ(id))delete R[id];});return D.passos.filter(p=>p.tipo!=='escolha'||visivelQ(p.q));}
+function botao(txt,fn){const b=el('button','btn btn-acc seguir',txt);b.type='button';b.onclick=fn;return b;}
+function opcoes(id,depois){const box=el('div','ops');
+ Q[id].opcoes.forEach(o=>{const b=el('button','op',o);b.type='button';b.setAttribute('aria-pressed',R[id]===o?'true':'false');
+  b.onclick=()=>{R[id]=o;depois(o);};box.appendChild(b);});return box;}
+function titulo(){if(R.problema&&R.problema!=='Outra coisa')return R.problema;return (T.trim().split('\n')[0]||'Pedido de orçamento').slice(0,100);}
+function respostas(){return Object.keys(Q).filter(id=>R[id]).map(id=>[Q[id].texto,R[id]]);}
+function mensagemCompleta(){const l=['*Pedido de orçamento pelo site*',''];respostas().forEach(([p,r])=>l.push(p+' '+r));
+ if(T.trim())l.push('','Descrição: '+T.trim());l.push('','Nome: '+C.nome.trim(),'Zona: '+C.zona.trim());
+ if(C.hora.trim())l.push('Melhor hora para contacto: '+C.hora.trim());if(FOTOS.length)l.push('','Vou enviar '+FOTOS.length+' fotos a seguir.');return l.join('\n');}
+function mensagemComLink(url){const l=['*Pedido de orçamento pelo site*',[titulo(),R.urgencia,C.zona.trim()].filter(Boolean).join(' · '),'',
+ 'Pedido completo'+(FOTOS.length?', com '+FOTOS.length+(FOTOS.length===1?' foto':' fotos'):'')+':',url,'','Nome: '+C.nome.trim()];return l.join('\n');}
+function seguinte(){i++;avisoDe=null;render(true);}
+// Fotos: o browser volta a desenhá-las num canvas e grava JPEG; isso reduz o tamanho e apaga os metadados (GPS incluído).
+function paraJpeg(canvas,q){return new Promise((ok,falha)=>canvas.toBlob(b=>b?ok(b):falha(new Error('jpeg')),'image/jpeg',q));}
+async function reduzir(ficheiro){const img=await createImageBitmap(ficheiro);const k=Math.min(1,LADO/Math.max(img.width,img.height));
+ const c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
+ c.getContext('2d').drawImage(img,0,0,c.width,c.height);const blob=await paraJpeg(c,.8);return {blob,img,url:URL.createObjectURL(blob)};}
+async function juntarFotos(lista,aviso){aviso.textContent='';
+ for(const f of Array.from(lista)){if(FOTOS.length>=MAX_FOTOS){aviso.textContent='No máximo '+MAX_FOTOS+' fotos.';break;}
+  try{FOTOS.push(await reduzir(f));}catch(e){aviso.textContent='Não foi possível ler uma das fotos. Experimente outra.';}}
+ render(false);}
+function areaFotos(box){const add=el('label','add');const inp=el('input');inp.type='file';inp.accept='image/*';inp.multiple=true;
+ add.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+ add.appendChild(el('span','',FOTOS.length?'Adicionar mais fotos':'Adicionar fotos do problema'));add.appendChild(inp);
+ const aviso=el('p','erro');inp.onchange=()=>{juntarFotos(inp.files,aviso);};
+ if(FOTOS.length<MAX_FOTOS)box.appendChild(add);
+ const m=el('div','miniaturas');FOTOS.forEach((f,n)=>{const d=el('div','mini');const im=el('img');im.src=f.url;im.alt='Foto '+(n+1);
+  const x=el('button','','✕');x.type='button';x.setAttribute('aria-label','Tirar a foto '+(n+1));x.onclick=()=>{URL.revokeObjectURL(f.url);FOTOS.splice(n,1);render(false);};
+  d.appendChild(im);d.appendChild(x);m.appendChild(d);});box.appendChild(m);box.appendChild(aviso);}
+// Cartão 1200x630 que aparece como pré-visualização do link no WhatsApp do profissional.
+function linhas(ctx,texto,largura,max){const pal=texto.split(' '),out=[];let l='';
+ for(const p of pal){const t=l?l+' '+p:p;if(ctx.measureText(t).width>largura&&l){out.push(l);l=p;}else l=t;}if(l)out.push(l);
+ if(out.length>max){out.length=max;out[max-1]=out[max-1].replace(/\s*\S*$/,'…');}return out;}
+async function cartao(){const c=document.createElement('canvas');c.width=1200;c.height=630;const x=c.getContext('2d');
+ x.fillStyle='#0f1b2d';x.fillRect(0,0,1200,630);let esq=60;
+ if(FOTOS.length){const im=FOTOS[0].img,k=Math.max(520/im.width,630/im.height),w=im.width*k,h=im.height*k;
+  x.save();x.beginPath();x.rect(0,0,520,630);x.clip();x.drawImage(im,(520-w)/2,(630-h)/2,w,h);x.restore();esq=574;}
+ const larg=1200-esq-54;let y=70;
+ if(R.urgencia){x.font='800 28px Inter, sans-serif';const t=R.urgencia.toUpperCase(),w=x.measureText(t).width+36;
+  x.fillStyle=R.urgencia==='Urgente, hoje'?'#c62828':'#ffc21a';x.beginPath();x.roundRect(esq,y,w,52,12);x.fill();
+  x.fillStyle=R.urgencia==='Urgente, hoje'?'#fff':'#1a1400';x.fillText(t,esq+18,y+36);y+=100;}
+ x.font='800 54px Archivo, Inter, sans-serif';x.fillStyle='#fff';
+ linhas(x,titulo(),larg,4).forEach(l=>{x.fillText(l,esq,y+50);y+=62;});
+ x.font='28px Inter, sans-serif';x.fillStyle='#c9d3e0';
+ const sub=[C.zona.trim(),R.imovel,FOTOS.length?FOTOS.length+(FOTOS.length===1?' foto':' fotos'):''].filter(Boolean).join(' · ');
+ linhas(x,sub,larg,2).forEach(l=>{x.fillText(l,esq,y+44);y+=40;});
+ x.font='700 26px Inter, sans-serif';x.fillStyle='#ffc21a';x.fillText('Novo pedido pelo seu site',esq,580);
+ return paraJpeg(c,.85);}
+async function enviar(b,erro){if(aEnviar)return;aEnviar=true;b.textContent='A preparar o seu pedido…';b.disabled=true;erro.textContent='';
+ const dados={slug:D.slug,titulo:titulo(),respostas:respostas(),descricao:T,nome:C.nome,zona:C.zona,hora:C.hora,
+  urgencia:R.urgencia||'',urgente:R.urgencia==='Urgente, hoje',imovel:R.imovel||'',idade:R.idade||''};
+ let texto;
+ try{const f=new FormData();f.append('dados',JSON.stringify(dados));FOTOS.forEach((ft,n)=>f.append('foto'+n,ft.blob,'foto'+n+'.jpg'));
+  f.append('cartao',await cartao(),'cartao.jpg');
+  const r=await fetch('/api/pedido',{method:'POST',body:f});const j=await r.json().catch(()=>({}));
+  if(!r.ok||!j.url)throw new Error(j.erro||('estado '+r.status));texto=mensagemComLink(j.url);}
+ catch(e){texto=mensagemCompleta();erro.textContent='Não conseguimos guardar as fotos. Vamos abrir o WhatsApp com o pedido escrito; envie as fotos lá.';}
+ aEnviar=false;b.disabled=false;b.textContent='Enviar pedido pelo WhatsApp';
+ location.href='https://wa.me/'+D.wa+'?text='+encodeURIComponent(texto);}
+function passoEscolha(p,box){const q=Q[p.q];box.appendChild(el('h3','',q.texto));
+ box.appendChild(opcoes(p.q,o=>{if(q.aviso&&q.aviso[o]){avisoDe=p.q;render(false);}else seguinte();}));
+ if(avisoDe===p.q&&q.aviso&&q.aviso[R[p.q]]){box.appendChild(el('p','aviso',q.aviso[R[p.q]]));box.appendChild(botao('Continuar',seguinte));}}
+function passoTexto(p,box){box.appendChild(el('h3','',p.titulo));box.appendChild(el('p','ajuda',p.ajuda));areaFotos(box);
+ const t=el('textarea');t.placeholder=p.exemplo;t.value=T;t.oninput=()=>{T=t.value;};box.appendChild(t);
+ const erro=el('p','erro');box.appendChild(erro);
+ box.appendChild(botao('Continuar',()=>{if(R.problema==='Outra coisa'&&!T.trim()){erro.textContent='Descreva o que precisa, por favor.';return;}seguinte();}));}
+function passoVarias(p,box){box.appendChild(el('h3','',p.titulo));
+ p.qs.forEach(id=>{const g=el('div','grupo');g.appendChild(el('b','',Q[id].texto));g.appendChild(opcoes(id,()=>render(false)));box.appendChild(g);});
+ const b=botao('Continuar',seguinte);b.disabled=!p.qs.every(id=>R[id]);box.appendChild(b);}
+function passoContacto(p,box){box.appendChild(el('h3','',p.titulo));
+ [['nome','O seu nome'],['zona','Zona ou freguesia'],['hora','Melhor hora para o contactarmos (opcional)']].forEach(([k,lab])=>{
+  const c=el('div','campo');const l=el('label','',lab);const inp=el('input');inp.type='text';inp.value=C[k];inp.name=k;inp.maxLength=80;
+  inp.oninput=()=>{C[k]=inp.value;};l.appendChild(inp);c.appendChild(l);box.appendChild(c);});
+ const erro=el('p','erro');box.appendChild(erro);
+ box.appendChild(botao('Ver o resumo',()=>{if(!C.nome.trim()||!C.zona.trim()){erro.textContent='Falta o nome ou a zona.';return;}seguinte();}));}
+function passoResumo(p,box){box.appendChild(el('h3','',p.titulo));
+ box.appendChild(el('p','ajuda','O profissional recebe no WhatsApp um link para esta folha, com as fotos.'));
+ const r=el('div','resumo');r.textContent=[titulo(),R.urgencia,C.zona.trim()].filter(Boolean).join(' · ')+'\n\n'+
+  respostas().map(([q,a])=>q+' '+a).join('\n')+(T.trim()?'\n\nDescrição: '+T.trim():'')+'\n\nNome: '+C.nome.trim()+(C.hora.trim()?'\nMelhor hora: '+C.hora.trim():'');
+ box.appendChild(r);
+ if(FOTOS.length){const m=el('div','miniaturas');FOTOS.forEach((f,n)=>{const d=el('div','mini');const im=el('img');im.src=f.url;im.alt='Foto '+(n+1);d.appendChild(im);m.appendChild(d);});box.appendChild(m);}
+ const erro=el('p','erro');const b=el('button','btn btn-wa seguir','Enviar pedido pelo WhatsApp');b.type='button';b.onclick=()=>enviar(b,erro);
+ box.appendChild(b);box.appendChild(erro);
+ const priv=el('p','privado','Ao enviar, o seu pedido e as fotos ficam guardados 90 dias pela Farol Digital, só para este profissional o ver. ');
+ const a=el('a','','Privacidade');a.href='/privacidade/';a.target='_blank';priv.appendChild(a);box.appendChild(priv);}
+const PASSO={escolha:passoEscolha,texto:passoTexto,varias:passoVarias,contacto:passoContacto,resumo:passoResumo};
+function render(rolar){const vis=visiveis();if(i>=vis.length)i=vis.length-1;const p=vis[i];raiz.textContent='';
+ const topo=el('div','topo-d');const v=el('button','voltar','← Voltar');v.type='button';v.hidden=i===0;v.onclick=()=>{i--;avisoDe=null;render(true);};
+ const pr=el('div','prog');pr.appendChild(el('small','','Passo '+(i+1)+' de '+vis.length));const bp=el('div','barra-p');const f=el('i');f.style.width=((i+1)/vis.length*100)+'%';bp.appendChild(f);pr.appendChild(bp);
+ topo.appendChild(v);topo.appendChild(pr);raiz.appendChild(topo);
+ if(R.urgencia==='Urgente, hoje'&&D.tel&&p.q!=='urgencia'){const u=el('p','urg','É urgente? Também pode ligar já: ');const a=el('a','',D.telTxt);a.href='tel:'+D.tel;u.appendChild(a);raiz.appendChild(u);}
+ const box=el('div');PASSO[p.tipo](p,box);raiz.appendChild(box);
+ if(rolar&&raiz.getBoundingClientRect().top<0)raiz.scrollIntoView({behavior:'smooth',block:'start'});}
+render(false);})();
+</script></div></div></section>
+<section class="cta-final"><div class="w"><h2>Uma avaria não espera.</h2><p>Este é um site de exemplo. O seu fica com o seu nome, os seus serviços e as suas avaliações.</p><div class="ctas"><a class="btn btn-acc" href="tel:+351928356076"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Ligar agora</a><a class="btn btn-wa" href="#orcamento"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg> Pedir orçamento</a></div></div></section>
+<footer><div class="w"><div>© 2026 Eletricista Exemplo · Lisboa<br>Site por Farol Digital (Labirinto Erudito, NIPC 519509480) · <a href="https://faroldigital.pt/sair/?n=exemplo" style="color:inherit">Não quero receber mais contactos</a></div>
+<a class="lre" href="https://www.livroreclamacoes.pt/Inicio/" rel="noopener" target="_blank" title="Livro de Reclamações Electrónico">Livro de Reclamações Electrónico</a></div></footer>
+<div class="barra"><a class="btn btn-wa" href="#orcamento"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg> Pedir orçamento</a><a class="btn btn-acc" href="tel:+351928356076"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Ligar</a></div>
+<script>(function(){var b=document.querySelector('.barra'),o=document.getElementById('orcamento');
+if(!b||!o||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(e){b.style.visibility=e[0].isIntersecting?'hidden':'visible';},{threshold:0.05}).observe(o);})();</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "462a674d58334d28a070cff4340d28b9"}'></script></body></html>
